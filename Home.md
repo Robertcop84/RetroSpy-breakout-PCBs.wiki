@@ -1,3 +1,3 @@
 Welcome to the RetroSpy-breakout-PCBs wiki!
 
-![RetroSpy Breakout](https://drive.google.com/file/d/1QXYg-0_LNIQc-TpXMzSQJg96gngxLA4Y/view?usp=sharing)
+![RetroSpy Breakout](https://i.ibb.co/tqsbZLW/IMG-20210530-213957.jpg)
