@@ -6,3 +6,5 @@ Prototype was missing the dip switch
 
 https://i.ibb.co/MV5rkC6/Capture.png
 
+Ground is pin 1 on the DB-9 connector, the other Arduino pins map 1:1 to the rest of the DB-9 pins.
+
